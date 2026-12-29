@@ -1,6 +1,6 @@
 cask "seaport" do
-  version "1.3.1"
-  sha256 "2ac4fe4b538b720fb538ae0c79381124ad88fca11ae8d2b611247f37558f3c62"
+  version "1.3.2"
+  sha256 "4710093f2c238c65b493c0dc3b591cf1c5e311ca6dc4f2a520ad5783b74a9313"
 
   url "https://github.com/samanx10/seaport/releases/download/v#{version}/SeaPort-#{version}.dmg"
   name "SeaPort"
